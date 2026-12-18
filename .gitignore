@@ -11,3 +11,6 @@ Thumbs.db
 
 # Claude Code local files
 .claude/
+
+# Plugin repositories, each its own clone
+claude-code-*/

@@ -1,0 +1,42 @@
+{
+  "name": "claude-code-commands",
+  "owner": { "name": "Jesús Pérez Paz" },
+  "description": "Claude Code plugins for code audits, API validation, release notes and knowledge bases, each hosted in its own repository.",
+  "plugins": [
+    {
+      "name": "security-scan",
+      "source": { "source": "github", "repo": "tx2z/claude-code-security-scan" },
+      "description": "OWASP security vulnerability scanner."
+    },
+    {
+      "name": "refactor-scan",
+      "source": { "source": "github", "repo": "tx2z/claude-code-refactor-scan" },
+      "description": "Identify refactoring opportunities and technical debt."
+    },
+    {
+      "name": "performance-scan",
+      "source": { "source": "github", "repo": "tx2z/claude-code-performance-scan" },
+      "description": "Detect performance issues and optimization opportunities."
+    },
+    {
+      "name": "test-coverage-audit",
+      "source": { "source": "github", "repo": "tx2z/claude-code-test-coverage-audit" },
+      "description": "Audit test quality beyond line coverage."
+    },
+    {
+      "name": "api-validator",
+      "source": { "source": "github", "repo": "tx2z/claude-code-api-validator" },
+      "description": "Validate APIs against REST/GraphQL best practices."
+    },
+    {
+      "name": "release-notes",
+      "source": { "source": "github", "repo": "tx2z/claude-code-release-notes" },
+      "description": "Generate release notes in multiple formats."
+    },
+    {
+      "name": "kb-generator",
+      "source": { "source": "github", "repo": "tx2z/claude-code-kb-generator" },
+      "description": "Builds and maintains a knowledge base (docs/kb/) from the code, with a freshness check."
+    }
+  ]
+}
